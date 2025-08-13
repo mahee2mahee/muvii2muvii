@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Magesh M — Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0f1724;
+            color: #e6eef6;
+        }
+
+        .navbar-dark .navbar-nav .nav-link.active {
+            color: #7be2a1 !important;
+        }
+
+        .hero {
+            padding: 4rem 0;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(90deg, #6b8cff, #7be2a1);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+       
+
+        .project-card {
+            background-color: #0b1220;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .progress-bar {
+            background: linear-gradient(90deg, #3f64eb, #07b045);
+        }
+        
+
+        footer {
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 1rem 0;
+            text-align: center;
+            color: #9aa4b2;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">Magesh<span class="text-success">.M</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-7">
+                    <h1 class="fw-bold">Hi, I'm <span>Magesh M</span></h1>
+                    <p class="lead text-secondary">Front-end developer building responsive and beautiful web interfaces.
+                    </p>
+                    <a href="#projects" class="btn btn-primary me-2">See my work</a>
+                    <a href="#contact" class="btn btn-outline-light">Hire me</a>
+                </div>
+                <div class="col-md-5 text-center">
+                    <img src="IMG20240329205058.jpg" class="img-fluid rounded shadow" alt="Profile">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-5 bg-dark">
+        <div class="container">
+            <h2>About Me</h2>
+            
+            
+            <p class="text-secondary">
+                I’m a front-end developer focused on creating responsive,
+                <p> performant and accessible web experiences.</p>
+                <p>I enjoy turning designs into clean code and learning new web technologies.</p>
+            </p>
+
+            <ul>
+                <p><strong>Experience:</strong><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAkpJREFUSEvlljtoVEEUhr8Vo0REG4U0JvhA0EgsDCiKLxAiouILUlgYCOIjRLDRRlACASuLiCaFaAQr8YkRX42oYAw2GhUUxUdjEAXBJIJpnB/OymW8uzuzeyGCAwt3Z8853+zM/5+5OcZp5MaJyz8HbgSmZrQbw8BTv1ahf/wIWJER+CGwKhR8GdiWEVi1doSCu4G9GYFPA22h4GPA0YzAqtMRCt4PnLLg98CcyEV8BGotZx/QEwreDlyy4JEyFP4LqLJ8aeVqKFiKlrLzYwrwE9CC2kv8+wnAykTMcuBxKHg+8DoRPBv4AOwCeiO3fR7wLhQ8HfieCF4KDLhGsBG4EQmeBvwIBSsueU6bgL5A4FbgisWOAZPS8or16k/ALEtqdSo9GwiWiuVdDR2PjumvUQys/rrEMu6mCcSrJu9rJHvAE2BZLPimO9cNlvQMuGbPh4Bqr9hX5/uZNifP7rFn6WFzLPic26oWS7oObLHnt8Bcr9hz59XFidg87AywOxZ83Hn3sCUlbxjNyVYL7LdBQIAu+94PyAUancCRWPBB4IQlvXSdbJFXQC1Ryh/y5iWoOps7AJyMBe8ELliSfChl3wJ0sacN+VWaOJ+wUDNwMRa8zr0M3POS5EttuzydF5t8q8aiNjnRi18L3I8FNwBScyWjHngVC65xtvhcCRWY4S6Vb7FgxeuyWG+fNSn+9WuO2tbeBu4AbwotPOb1djKw2hbR5ESz0Iq+cN0pD3pgSi+5UTFgv5gsozv6S0lKSkAl4HJ4f3L+P/BvavxgHz4dgFcAAAAASUVORK5CYII="/> HTML,<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAkpJREFUSEvlljtoVEEUhr8Vo0REG4U0JvhA0EgsDCiKLxAiouILUlgYCOIjRLDRRlACASuLiCaFaAQr8YkRX42oYAw2GhUUxUdjEAXBJIJpnB/OymW8uzuzeyGCAwt3Z8853+zM/5+5OcZp5MaJyz8HbgSmZrQbw8BTv1ahf/wIWJER+CGwKhR8GdiWEVi1doSCu4G9GYFPA22h4GPA0YzAqtMRCt4PnLLg98CcyEV8BGotZx/QEwreDlyy4JEyFP4LqLJ8aeVqKFiKlrLzYwrwE9CC2kv8+wnAykTMcuBxKHg+8DoRPBv4AOwCeiO3fR7wLhQ8HfieCF4KDLhGsBG4EQmeBvwIBSsueU6bgL5A4FbgisWOAZPS8or16k/ALEtqdSo9GwiWiuVdDR2PjumvUQys/rrEMu6mCcSrJu9rJHvAE2BZLPimO9cNlvQMuGbPh4Bqr9hX5/uZNifP7rFn6WFzLPic26oWS7oObLHnt8Bcr9hz59XFidg87AywOxZ83Hn3sCUlbxjNyVYL7LdBQIAu+94PyAUancCRWPBB4IQlvXSdbJFXQC1Ryh/y5iWoOps7AJyMBe8ELliSfChl3wJ0sacN+VWaOJ+wUDNwMRa8zr0M3POS5EttuzydF5t8q8aiNjnRi18L3I8FNwBScyWjHngVC65xtvhcCRWY4S6Vb7FgxeuyWG+fNSn+9WuO2tbeBu4AbwotPOb1djKw2hbR5ESz0Iq+cN0pD3pgSi+5UTFgv5gsozv6S0lKSkAl4HJ4f3L+P/BvavxgHz4dgFcAAAAASUVORK5CYII="/> CSS, JavaScript.</p>
+
+           
+                <p><strong>Tools:</strong><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAApJJREFUSEvFlklrF0EQxX+5C6JgUPSqmHwFFREXxAWMe+KuFw8iXvwWXkQ86MG4r7gSI+KCB0UP3t1ObohiIi6gN+0n1VD0v2d6AqPpyzDd0/Wq3rxauhin1TVOuIwFeBbQD7V3zgPPmwTTFHgy8ArQs279AGYD70vgTYGvAH3O2FHgg71PBPa5s7vA4jaA1wKXgC/B4CNgBTAMLDfjJ4CtgAAV7QxgB3C8DrwUsad4gxl/BnQD24ARYAiIFAtYDnwFpIlPVeAl4HNBLBuB68AqM6LnVeC7AU4DdgNH7FyRyinPSgd+HbCoVDQ578+awmXwITDPWdY/f2msbAFO56KuAtZlpcXUoOZNgTYB+SUWxIbWfuBAch6dli56gI8peBWwvBTgTROTv+cj0v4vE9XrxHhkJWcjWwzqKJbtY6baO8AbYJepfW4C7IUphi748zRiH00uJRaaan8CvZZi8X/uAQ4n4OvCdxeBUWCmPf9+kgJHRd4LolmUGJlg/316MLAXOGTnkaEqyiVQfSMHlJIdwAuA+1V55/ZVRKTi324vaqJ0fSlwO414PvCgdBN4DMxJgE8CSp3SUuTK7w6qo3BKVKs2H2xI9WVgNaB6vyZHtfa8uHYCg0kI/0xcwimlUxSg0ultSCk5qP9el04DruBkVR0DPAVs/t8FROCTQi1+EfJySkXJVARnzMtcyVwJ3LA8H1PJLFHetEmoT4u9jlVqi5qhlPTX3ATi2+I3QAUl1xZvAcuq8qsE7Ovt+lA4lGZxENgOvLMS2vogIIdjvf0MPLFu5TtOVHmro09kShNHnEC0VzfsKc2WlEpYiep4XzOWupAKTN1qfbwVWJOBXp3oaSnaXK1ucqeVb5pS3QqYN/IH4oSuH/00lfEAAAAASUVORK5CYII="/> VS Code <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAA4dJREFUSEvFlk9MFHcUx79vFltXsGxDQmpsUms82DamPbQXFXbWi1GrCYmixsYmhVkCpbQ17s4mNWYNCSwrFWuKlmUjMVwMxmg8KAZ1d+Fgopx7bEkLpCE9tCl/rLDz2t/CwszO7M4sYpzbvHnvfd73/d5vfj/CK3roFXGxKjAzU290+CAkbdYf8D1YTfFFgwcGBlx//1J5A4QaAWTGVUX11hMRF1NAUeBcaBYk4P6QXPfSwD1tie2Si54A2JgLIeByvSp/6RTuSHFPeHSD5J4JTMxVt27aMPKRxNojAOUvArcFC6jLPX2fgd0M9CtB7+d934+8l05rwwAqTAoJV5Sg3GSnvCB4Uen0PQDVy4mIu5Wgr1m8x9sT21iiLgCf6kHE/EN9yPdNIXhe8FJ77wLszU0gSdhZF5AfC/uV9sSWEol+zfVhRpc/JJ/KB7cEWyrVZZDAn9SpvlFh6okMlUu0bgyAxwQn6vQHvQEruAm8BB0EUFWg2jEGV5XPVU79jPcX3n59+EOWWAycCQ7gvKLKQYtBXDHpB8l+OLhmfp321DXvaver8slY5NEHRNIIgDfNsXRRUb3fGuYg+9IXTqxfcEuDVmtq3SquYWAUoN+zquKdD9/RNGkHsdQM8F5DHKNNCcnfZW3LrY51JJsI6LZTuhJoAIOZj/tDvuviezicKNnspr/+L6hUn49Jk/3BPSlhWwb3RlNHwZwJdPIQjGAAXyuqfEkHFp14y5CLqEEJemMGsHiJRVPnifn0KsG/AbxLUX3jsUjyHBHOGvPQQ81Tuq+h4eN5E1gYejtSXQAX3PyLgSbFheodmnPPHmxp2f+vaY31UbFI8gIRDFOYk3WGiXen6bXJEm3+D/2SWdAHNU/ZoazSguCM8mjyMhiNVjIY3OhXfT8tdihxGKAbeeQOaZ6yA7lQy1brE/RGkpdA+MqUVKKtSsCb+U1ea3tQ8dxV8meuDwF30p6yw1ZQW/Ci8sSPYMo9Z2OKKjeI7/FIqpWJz+jBDNyenOMj4bBvId/C2x6LmeQdyW4GjEcdQ9y1/slegZbXjvnm+DMcKwR1pFg4ZS53Hak4Eb4ouNUYtyaeca0d1DHYEZxxq3zr1JHa2tq0s/+AE68ln7zKi4QWpThbn4DHo8l+gE4sJbj+xrtTnzlVaruP7RohDhUQXJOz3u5wmDQ7f4vtVmzI2vg72k5rgzJm+Q9MfmEuAcV8ngAAAABJRU5ErkJggg=="/> Git <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAABFhJREFUSEvFln9oW1UUx7/nvveSrusGhSbpilvdkqyMCDJQytChpUmtEx2OORFF/VuZa6dzTtnUSQeOdrIf/whqFRz+IQgD2dY27aj7R2Qw/9isLknnpK1N0rW0WpvmvXePvGhZfryX/lDY/S+553w/59xzzruXcJcW3SUulgW+fslT5TLEfQrkBklCWEGzxF+CcHONKm96m9J/LjWRJYFjF7zbSKVmAm9lQHEQZ4CvMXM02DIxuFgAZcHxHp+XhWwn0JbFhPL3CTRkCONMQ/PtUSc/R3AiWvsgS9kOQuVyoAu2DMxC4EiwOZWw87cFxwe8D8HEgZUAC3yY5xRNObSxafzXYi1bcKLP+y4DW/8zGLC6d0zqa9uDO+LzheUoUk/0eR7WDZpRVRz9P8A5DckDgcfSpxzBiWjNZmZxXJHmW6ZQdwP8QDGcAQOMc8R0dTmB+VuSPxFBLvgUHHW81/s6CNsJGFVc1Glk+aN8cQYPqSpOmkx+SFpv7ZkGDTe0jv9wo8fXSCSfcgpGEOL+SLq7BHzlCrTqSc9ZJnJZmwqoW2deJwit1m8CrqJC70ZGa2NgU9H4DE5VJ89UT3v2s6Rttl3MnN0UST9HBPNfvX/MYhdrQ6TIjjtOnGHdfINU9TiArFEp96pzohOAz2E8ftRXyS4to3zKzLngSzqZ+YC/JR0rBPd6W4jwSoEx8YAADYHpXtPga6TiYLm6EriTmRqtctnaCToVaE4OFIDj/d6nIfFSSTOReNvlnvtdz7ifBLCrHJglf6koVhPTC3Z2DOoORpLnijL2PENEz9s43AhEUm/G+7wvLgpmPkuCdDBetj1qkp/4wxPfFoCHo96IZLxq7yA6mHgNJL9WNmPCh4KpkcGP2tkJ4q5N4fTlAvCtgdqQbuY3V54rY5yN1D6oniNEFHKAJ7Nu+Z42L04ToNrZSKL9m8PJ4QIwM5Thft9Xjh0JGpydz3xeWeF+B4xAvjAxElmhHdPY2AXwE/aBccYfzo0TF4BzI9XjayfBjzgdp2RcXFWV+iLzhy9MClZbdmxiNuBKXriV9a03iLtAyD0QShf3ByLp0wv/F3y5Yv1eP0l0lasjGFMAvoeg6VzkJOuF0D+WuuswE/xOvroh2rY8fueWKrmdEr2eg0z2Xx+HTKLEYoiJ9zpBmfFdsCV1oqA8xcbWq4MEn2CgqmzmuWwpq7gq9hmZuWMgVDvYz8ybrrZQ68hkWbC1Ody/rl5K8wMAa8uOD9NnAljNxM/ajyGmZNY4HNwxOVK87/j0iZ2v9UCT7xNQ5yA6orhkh5lVTtpPAv9mqtrRhqaxCVv/chnFzgfcwjWzG6CdxeIS5iEFyp6SlwrDJIFvMpOpr0N7kHXSX9Lz9pdLdTUiq+8kgfsB2sCSBoVAlMFWOXLLusOZ6LLmzvTUb5+2Or/sWhI4X+Hn3po6U6MZLStCQsFGQXLMxa7r94RHby8GW7S5liOwUttlZ7xSULHf39DXtC5kEaERAAAAAElFTkSuQmCC"/> Chrome DevTools</p>
+
+
+                <p><strong>Interested in:</strong> UI animations, modern CSS, accessibility</p>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-5">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="row g-4 mt-3">
+                <div class="col-md-4">
+                    <div class="card project-card text-light">
+                        <div class="card-body">
+                            <h5 class="card-title">Responsive Product Gallery</h5>
+                            <p class="card-text">Grid-based gallery with hover effects.</p>
+                            <a href="#" class="btn btn-sm btn-primary">Live</a>
+                            <a href="#" class="btn btn-sm btn-outline-light">Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card project-card text-light">
+                        <div class="card-body">
+                            <h5 class="card-title">Animated Landing Page</h5>
+                            <p class="card-text">Clean landing page with animations.</p>
+                            <a href="#" class="btn btn-sm btn-primary">Live</a>
+                            <a href="#" class="btn btn-sm btn-outline-light">Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card project-card text-light">
+                        <div class="card-body">
+                            <h5 class="card-title">Portfolio Website</h5>
+                            <p class="card-text">Showcasing skills and contact form.</p>
+                            <a href="#" class="btn btn-sm btn-primary">Live</a>
+                            <a href="#" class="btn btn-sm btn-outline-light">Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-5 bg-dark">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="mb-3">
+                <label>HTML</label>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 95%"></div>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label>CSS</label>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 90%"></div>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label>JavaScript</label>
+                <div class="progress">
+                    <div class="progress-bar" style="width: 80%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2>Contact</h2>
+            <form id="contactForm">
+                <div class="mb-3">
+                    <label class="form-label"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAZVJREFUSEvtlk1Kw1AQx2fSRRduPIGKQltcaJOAlIJIvYIXEEHUG7ireghR8AR6CIvrvBe6S6ToxhOImNKSN5KHCemnLyYSg2b5Mo/fzH9m3gxCTh/mxIVU4BpjZyqOO6Y5YZcKXOWcVMCuYUxwigmOR1vjfIcAOvJM03bdev1+nhqpIs4MvNHtLvR9f08jWlXJXdxGACwj4n5whogtR9c765a1JBAPQNOe3zzv9qXZ9MI7UcQrtr1YJrIAYC0pdNw+BFcY20bEB/mfyPWHw61eo/EqnQsvVTk/AYDLtNB4jkfyHrARDx91/WYEXLHtNhLJfnN1XQNEpVYJHZ1XXGHbIcCFYxjt3wsOogCilpL8pVKZhDid1k5VzoWsOaLz8BWLcjxN6viZArwLAJszwDJtylL/g7+QOzupcysuhYKKTIrXxzXGjgjxKkmUM20/x+L4k4lEx45pXo+8XHJIADD4xmRSGRIE0BODgTkxJILLPzUWBeLTe79/N3UsppW4mBtI0qj/3paZ20KfNDVx+8zW26ROfABnzWAuqiWXUgAAAABJRU5ErkJggg=="/>Name</label>
+                    <input type="text" class="form-control" placeholder="Magesh" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAlRJREFUSEvtljFs01AQhv+LnSAECwtLU1dVQGwgJpCY2OhC2Viqiq1iAQlRiu2mdRtsU4oqwYK6oaoLGzCAmJiQYEKwIYgq7HRhYQGhJnaOvPDsOqVBTppQJOrFfqd7/3d3757fI+zSQ7vExR74r1W+pdSDrmsS82UAAz2OYJ2JHvi6bke6MXjItkeY6FmPgS1yzHzON80XwhiDZba3pOd3AAd6FESsxYDpG4bTAtZcdxbMljBmiIbrzKsAzuwQ/ipDNFZnXmvqMM95ptlkxBknwZ5hUMOJNNe9CkBEuL/DAH4AMDxdvwci1hyH24Nt22o4zQqHJlg+edc9ojCvMnAqDZyANyHRWEXXP0X+qcEEPFaz2Yny5OSX5mTLymi53PXGKswD2NcmgA0AM161eheWVRc+hcXFw0GttszAhVQZS+GvzHzNN82HEWi4VDoWKMojAk4k4Qy8U8Pw4lqx+CGyD9r2JSJaAnAo9t12jROl3pLRy1BRxtenpioye3Uol7vJwIxskvnP1eptWFYgxgMLC3klDFcAnP2tMh2CxfxvYJ72DOO+aBZhyNv2cfGumOZ7WUbSHOcKiMSWPLjtcnQB/qVN9JqDYLxSLH5MCudLpaOkqivEfPqPDdgtWIpugGjOKxTuiLFWLt8As9gN7ZpuM5YdgiOht/LjZJpt1klXp9ZL7dijjFPzut1OnQPazfinMt5yLPYuy4QSE01Hl4HN89hxzhPwpC9EKcrAqG8YT+UfT1rFQZDNLoNopB9XHzA/92q1iegA2bve9nOJW7T/v1L/BM96Gy6p8m/ZAAAAAElFTkSuQmCC"/>Email</label>
+                    <input type="email" class="form-control" placeholder="mahee12mahee824@gamil.com" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAj9JREFUSEvtlr+L1EAUx78vWQU7/wA3sRBOrAQbYT3UQvAXd9qIthZWYiHKkR9bzuwdYiE2/gX+aE4U/IWF9loJoiji5i6rrVipezNPRxKYze2F3U3OAzVNkpn33ud9X15mhrBBF20QF6vBzORLeZSJ9oDZqZQYkSbgZRKGD4txVoF9Ke8ycKISsOBMwO0kDM/YwwNgT8pdAF7XCc1jsVI7ltvtD/n7AHh7p3NAMz8zkw7RwW4QPK+SRFm8vwPsC3FZMd9M47hnKvVHFDelvELAJQCJq/X+j3GcrDvYghqhPVfrVm1gT4hTGnibRtEru+F8KQUDYTb2ySFqdYOgW0upvfn5fdDadPtXrdTetN1+bwKvpTRPrHKpPSmvAbiQBfxMSrW0654lIM7GUodoOldaGxjM5El5A0TnsqBfAGzNnrvKdad7c3Np8Z+vrDgP2JTyOgHnLUCitW7lv8+6gbPvmsNLobU0V1GJWShWGo1bw8pr29ZW6nHX7f9ge7cb3J2k3KmBNyUl/aGJZtMgeGzbbOt0DjvM9wBsXstXAVO9MHw3dD/+3bVCLBLRyRJ4n5hnkyh6ZGx8IY4wkYFuKvG5sxSGp+35oWeu5sLCDDHvhjZHpuwi2vJrybwIoAGgr4lmzIzDfD+DroD5KoBvlo8m5hd5kuXgkrQzdQZk4N8NN4cy8/HlKHoyauePfbz1hDgEogdWaftgPrYURU9HhRq7scHGyYJjEujEYONoOtncix0+quqJFI8avMzu3wP/BCxZwi7gRwoZAAAAAElFTkSuQmCC"/>Message</label>
+                    <textarea class="form-control" rows="4" placeholder="Write your message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send message</button>
+            </form>
+            <div id="formAlert" class="mt-3 text-success"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© <span id="year"></span> Magesh M — Built with Bootstrap</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
